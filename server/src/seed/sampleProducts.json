@@ -1,0 +1,214 @@
+[
+  {
+    "name": "Yamaha Sniper 155",
+    "model": "Sniper 155R",
+    "slug": "yamaha-sniper-155",
+    "brand": "Yamaha",
+    "category": "underbone",
+    "price": 125000,
+    "engineCC": 155,
+    "description": "Race-bred underbone with aggressive styling and liquid-cooled 155cc engine.",
+    "stock": 8,
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/1406132/pexels-photo-1406132.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "alt": "Yamaha Sniper 155 on a track"
+      },
+      {
+        "url": "https://images.pexels.com/photos/1005058/pexels-photo-1005058.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "alt": "Close-up of Yamaha Sniper 155"
+      }
+    ],
+    "specs": {
+      "transmission": "6-speed manual",
+      "fuelSystem": "Fuel injection",
+      "cooling": "Liquid-cooled",
+      "weight": "121 kg",
+      "seatHeight": "795 mm",
+      "colorOptions": ["Race Blue", "Black", "Red"]
+    },
+    "isFeatured": true
+  },
+  {
+    "name": "Honda Click 150i",
+    "model": "Click 150i",
+    "slug": "honda-click-150i",
+    "brand": "Honda",
+    "category": "scooter",
+    "price": 98000,
+    "engineCC": 150,
+    "description": "Sporty scooter with LED lighting and Idling Stop System.",
+    "stock": 10,
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/210887/pexels-photo-210887.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "alt": "Honda Click 150i scooter"
+      }
+    ],
+    "specs": {
+      "transmission": "V-Matic",
+      "fuelSystem": "PGM-FI",
+      "cooling": "Liquid-cooled",
+      "weight": "113 kg",
+      "seatHeight": "769 mm",
+      "colorOptions": ["Red", "Blue", "Black"]
+    },
+    "isFeatured": true
+  },
+  {
+    "name": "Suzuki Raider R150 Fi",
+    "model": "Raider R150",
+    "slug": "suzuki-raider-r150",
+    "brand": "Suzuki",
+    "category": "underbone",
+    "price": 115000,
+    "engineCC": 147,
+    "description": "Iconic underbone king with high-revving engine and sharp styling.",
+    "stock": 6,
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/258045/pexels-photo-258045.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "alt": "Suzuki Raider R150 underbone"
+      }
+    ],
+    "specs": {
+      "transmission": "6-speed manual",
+      "fuelSystem": "Fuel injection",
+      "cooling": "Liquid-cooled",
+      "weight": "112 kg",
+      "seatHeight": "780 mm",
+      "colorOptions": ["Titan Black", "Red", "Blue"]
+    },
+    "isFeatured": true
+  },
+  {
+    "name": "Yamaha Aerox 155",
+    "model": "Aerox 155",
+    "slug": "yamaha-aerox-155",
+    "brand": "Yamaha",
+    "category": "scooter",
+    "price": 120000,
+    "engineCC": 155,
+    "description": "Sporty maxi-scooter with VVA engine and bold racing graphics.",
+    "stock": 12,
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/1005059/pexels-photo-1005059.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "alt": "Yamaha Aerox 155 scooter"
+      }
+    ],
+    "specs": {
+      "transmission": "V-belt automatic",
+      "fuelSystem": "Fuel injection",
+      "cooling": "Liquid-cooled",
+      "weight": "122 kg",
+      "seatHeight": "790 mm",
+      "colorOptions": ["Orange", "Blue", "Matte Black"]
+    },
+    "isFeatured": true
+  },
+  {
+    "name": "Kawasaki Ninja 650",
+    "model": "Ninja 650",
+    "slug": "kawasaki-ninja-650",
+    "brand": "Kawasaki",
+    "category": "bigbike",
+    "price": 430000,
+    "engineCC": 649,
+    "description": "Track-inspired big bike perfect for spirited rides and weekend track days.",
+    "stock": 3,
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/752484/pexels-photo-752484.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "alt": "Kawasaki Ninja 650 sport bike"
+      }
+    ],
+    "specs": {
+      "transmission": "6-speed manual",
+      "fuelSystem": "Fuel injection",
+      "cooling": "Liquid-cooled",
+      "weight": "193 kg",
+      "seatHeight": "790 mm",
+      "colorOptions": ["Lime Green", "Black"]
+    },
+    "isFeatured": true
+  },
+  {
+    "name": "Yamaha XSR155",
+    "model": "XSR155",
+    "slug": "yamaha-xsr-155",
+    "brand": "Yamaha",
+    "category": "moped",
+    "price": 160000,
+    "engineCC": 155,
+    "description": "Neo-retro street bike with modern tech and classic looks.",
+    "stock": 5,
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/210182/pexels-photo-210182.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "alt": "Yamaha XSR155 neo retro"
+      }
+    ],
+    "specs": {
+      "transmission": "6-speed manual",
+      "fuelSystem": "Fuel injection",
+      "cooling": "Liquid-cooled",
+      "weight": "134 kg",
+      "seatHeight": "810 mm",
+      "colorOptions": ["Garage Metal", "Matte Blue"]
+    },
+    "isFeatured": false
+  },
+  {
+    "name": "Honda CBR150R",
+    "model": "CBR150R",
+    "slug": "honda-cbr-150r",
+    "brand": "Honda",
+    "category": "moped",
+    "price": 180000,
+    "engineCC": 149,
+    "description": "Entry-level sport bike with full fairing and aggressive riding position.",
+    "stock": 4,
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/977003/pexels-photo-977003.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "alt": "Honda CBR150R sport bike"
+      }
+    ],
+    "specs": {
+      "transmission": "6-speed manual",
+      "fuelSystem": "PGM-FI",
+      "cooling": "Liquid-cooled",
+      "weight": "139 kg",
+      "seatHeight": "788 mm",
+      "colorOptions": ["Red", "Repsol"]
+    },
+    "isFeatured": false
+  },
+  {
+    "name": "Suzuki Burgman Street 125",
+    "model": "Burgman Street",
+    "slug": "suzuki-burgman-125",
+    "brand": "Suzuki",
+    "category": "scooter",
+    "price": 87000,
+    "engineCC": 124,
+    "description": "Comfort-focused scooter with maxi-style bodywork and ample storage.",
+    "stock": 9,
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/1402787/pexels-photo-1402787.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "alt": "Suzuki Burgman 125 maxi scooter"
+      }
+    ],
+    "specs": {
+      "transmission": "CVT",
+      "fuelSystem": "Fuel injection",
+      "cooling": "Air-cooled",
+      "weight": "110 kg",
+      "seatHeight": "780 mm",
+      "colorOptions": ["White", "Matte Black"]
+    },
+    "isFeatured": false
+  }
+]

@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply font-body bg-mtro-dark text-white;
+}
+
+.mtro-gradient-bg {
+  background-image: linear-gradient(180deg, #0C1C62 0%, #0B5C78 45%, #02101F 100%);
+}
+
+.mtro-checker-bg {
+  background-image: linear-gradient(45deg, rgba(255,255,255,0.08) 25%, transparent 25%, transparent 50%, rgba(255,255,255,0.08) 50%, rgba(255,255,255,0.08) 75%, transparent 75%, transparent);
+  background-size: 32px 32px;
+}
+
+.mtro-podium-card {
+  @apply rounded-2xl shadow-podium bg-mtro-card border border-white/5;
+}
